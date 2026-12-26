@@ -3,7 +3,7 @@
 
 package:
   name: r-clinify
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0077147211ac59fcef35f98e2594c90b19b61f4807a066fc28c3e5c4490a1e17
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
